@@ -951,12 +951,18 @@ h3 {
   .top-phone { gap: 6px; padding: 6px 10px; }
   .top-phone strong { font-size: 0.95rem; }
   h1 { font-size: clamp(1.75rem, 8.5vw, 2.6rem) !important; line-height: 1.05 !important; margin-bottom: 14px; }
+  h2 { font-size: clamp(1.2rem, 5.5vw, 1.6rem) !important; line-height: 1.15 !important; margin-bottom: 8px; }
+  .step__header { margin-bottom: 12px; }
   .start-screen__content { padding: 20px 16px 24px; transform: none; }
   .start-screen__content::before { inset: 0; border-radius: 14px; backdrop-filter: blur(10px) saturate(1.1); }
   .button { width: 100%; min-height: 48px; padding: 10px 20px; font-size: 0.96rem; }
   .quiz-panel__top { grid-template-columns: 1fr; }
   .icon-button { position: absolute; top: 108px; right: 30px; }
   .progress { padding-right: 56px; }
+  .choice-list { gap: 8px; }
+  .choice { min-height: 48px; padding: 8px 12px; font-size: 0.88rem; }
+  .choice::after { width: 18px; height: 18px; }
+  .choice.is-selected::before { right: 21px; width: 6px; height: 9px; }
   .quiz-actions { gap: 10px; margin-top: 14px; padding-top: 8px; grid-template-columns: 1fr; }
   .secure-note { margin-top: 4px; font-size: 0.84rem; order: 3; }
 }
